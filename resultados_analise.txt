@@ -1,0 +1,22 @@
+RESUMO DAS ANÁLISES
+==================================================
+
+1. AVALIAÇÃO POR GÊNERO:
+------------------------------
+                   media_avaliacao  quantidade  desvio_padrao  media_roi
+genero                                                                  
+Ação                          5.74         196           2.59      12.26
+Comédia                       6.05         210           2.54      11.11
+Drama                         5.85         174           2.46      11.04
+Ficção Científica             6.13         206           2.72      12.60
+Terror                        5.51         214           2.66      10.53
+
+2. TOP 10 DIRETORES:
+------------------------------
+           media_avaliacao  numero_filmes  total_votos  media_roi
+diretor                                                          
+Diretor A             6.66            200     10140196      13.82
+Diretor D             5.89            213     10113138      12.54
+Diretor E             5.71            203     10485479      11.92
+Diretor C             5.50            209     10292926       9.40
+Diretor B             5.49            175      9812656       9.64
